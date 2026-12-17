@@ -1663,13 +1663,14 @@ html body.page-cv main .d-flex.pt-2 {
 
 /* Menu follows the name (design option C): it starts 40px after the icon.
    The icon (8px gap + 35px) hangs outside the name's box, so the menu sits
-   8 + 35 + 40 = 83px after the end of the name, on every tab */
+   8 + 35 + 40 = 83px after the end of the name, on every tab (65px margin:
+   the link itself adds 18px of padding before the word) */
 @media (min-width: 576px) {
     html body nav.site-nav .navbar-collapse {
         flex-grow: 0 !important;
     }
     html body nav.site-nav .navbar-nav {
-        margin-left: 83px !important;
+        margin-left: 65px !important;
     }
     html body nav.site-nav .navbar-nav .nav-item:first-child .nav-link {
         margin-left: 0 !important;
