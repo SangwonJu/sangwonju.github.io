@@ -1600,3 +1600,15 @@ html body nav.site-nav .navbar-brand__icon {
 html {
     overflow-y: scroll;
 }
+
+/* Each menu item is as wide as its bold (active) form on every tab, so the
+   bold current tab does not push the items after it */
+html body nav.site-nav .navbar-nav .nav-link::after {
+    content: attr(data-text);
+    display: block;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    font-weight: 600;
+    pointer-events: none;
+}
