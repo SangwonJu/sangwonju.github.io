@@ -1553,13 +1553,13 @@ html body.page-home main .profile-card h1.profile-name {
     font-weight: 700 !important;
 }
 
-/* Small doodle face to the right of the navbar name: 31px tall, its
-   drawing centred on the capital "S" (8px below the baseline) */
+/* Small doodle face to the left of the navbar name: 35px tall, its
+   drawing centred on the capital "S" (11px below the baseline) */
 html body nav.site-nav .navbar-brand__icon {
     width: auto;
-    height: 31px;
-    margin-left: 7px;
-    vertical-align: -8px;
+    height: 35px;
+    margin-right: 8px;
+    vertical-align: -11px;
 }
 
 /* Footer: "Last updated" and the credit line side by side on one row,
