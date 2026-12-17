@@ -1661,17 +1661,15 @@ html body.page-cv main .d-flex.pt-2 {
     }
 }
 
-/* Menu over the text column (design option A): from 992px up the bar is a
-   two-column grid, 384px (330px profile column + 54px gap, as on About) then
-   the menu, so "About" starts on the About text's left edge on every tab */
-@media (min-width: 992px) {
-    html body nav.navbar.site-nav > .container-lg {
-        display: grid !important;
-        grid-template-columns: 384px 1fr;
-        align-items: baseline !important;
+/* Menu follows the name (design option C): it starts 33px after the icon.
+   The icon (8px gap + 35px) hangs outside the name's box, so the menu sits
+   8 + 35 + 33 = 76px after the end of the name, on every tab */
+@media (min-width: 576px) {
+    html body nav.site-nav .navbar-collapse {
+        flex-grow: 0 !important;
     }
     html body nav.site-nav .navbar-nav {
-        margin-left: 0 !important;
+        margin-left: 76px !important;
     }
     html body nav.site-nav .navbar-nav .nav-item:first-child .nav-link {
         margin-left: 0 !important;
