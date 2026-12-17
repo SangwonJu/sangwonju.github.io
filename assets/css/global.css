@@ -1595,9 +1595,11 @@ html body nav.site-nav .navbar-brand__icon {
 }
 
 /* Always keep the scrollbar's space, so short pages (Teaching, CV) are as
-   wide as long ones and the navbar does not shift between tabs */
+   wide as long ones and the navbar does not shift between tabs. Reserves the
+   gutter only: does not force <html> to scroll (overflow-y: scroll did, which
+   made scrolling up at the top keep going) */
 html {
-    overflow-y: scroll;
+    scrollbar-gutter: stable;
 }
 
 
