@@ -1553,14 +1553,6 @@ html body.page-home main .profile-card h1.profile-name {
     font-weight: 700 !important;
 }
 
-/* Desktop: the navbar row (name + links) starts where the centred
-   profile photo starts: (330px column - 200px photo) / 2 = 65px in */
-@media (min-width: 992px) {
-    html body nav.site-nav .navbar-brand {
-        margin-left: 65px;
-    }
-}
-
 /* Small doodle face to the right of the navbar name: 27px tall, its
    drawing centred on the letters of "Sangwon Ju" (8px below the baseline) */
 html body nav.site-nav .navbar-brand__icon {
