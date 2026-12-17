@@ -839,7 +839,7 @@ main ul.profile-links li a:not(.btn):not(.nav-link):hover .line-icon {
 }
 
 .sticky-top {
-    top: 80px !important;
+    top: 72px !important;
 }
 
 /* =====================================================================
@@ -1392,13 +1392,13 @@ html body button:focus-visible {
     }
 }
 
-/* top bar: 64px including its 1px bottom line (8px grid) */
+/* top bar: 56px including its 1px bottom line (8px grid) */
 html body nav.navbar.site-nav {
-    height: 64px !important;
-    min-height: 64px !important;
+    height: 56px !important;
+    min-height: 56px !important;
 }
 html body {
-    padding-top: 64px !important;
+    padding-top: 56px !important;
 }
 @media (max-width: 575.98px) {
     /* the open phone menu grows below the bar */
@@ -1406,15 +1406,14 @@ html body {
         height: auto !important;
     }
     html body nav.navbar.site-nav > .container-lg {
-        min-height: 64px;
+        min-height: 56px;
     }
 }
 
-/* as on 4001: the name and menu sit low in the bar (about 11px above its
-   bottom line) rather than centred */
+/* name and menu centred in the 56px bar (their capitals sit on its middle) */
 @media (min-width: 576px) {
     html body nav.navbar.site-nav > .container-lg {
-        padding-top: 23px !important;
+        padding-top: 12px !important;
 
     }
 }
@@ -1647,4 +1646,12 @@ html body.page-research main .text-profile-bio.p-4 {
         background: #1a4f8b;
         pointer-events: none;
     }
+}
+
+/* The first thing on every tab starts 40px under the bar: drop the extra
+   top padding the first block carried on Teaching, CV and Research */
+html body.page-teaching main h2.pt-2,
+html body.page-cv main .d-flex.pt-2,
+html body.page-research main .text-profile-bio.p-4 {
+    padding-top: 0 !important;
 }
