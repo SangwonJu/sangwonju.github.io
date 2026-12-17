@@ -1200,7 +1200,7 @@ html body nav.site-nav .navbar-nav .active > .nav-link {
    the photo's top lines up with the first heading, paragraphs 14px apart,
    sections well apart */
 html body main.container-lg {
-    padding-top: 26px;
+    padding-top: 40px;
 }
 html body.page-home main .profile-card .card-body {
     padding-top: 0 !important;
@@ -1392,13 +1392,13 @@ html body button:focus-visible {
     }
 }
 
-/* top bar: 65px */
+/* top bar: 64px including its 1px bottom line (8px grid) */
 html body nav.navbar.site-nav {
-    height: 65px !important;
-    min-height: 65px !important;
+    height: 64px !important;
+    min-height: 64px !important;
 }
 html body {
-    padding-top: 65px !important;
+    padding-top: 64px !important;
 }
 @media (max-width: 575.98px) {
     /* the open phone menu grows below the bar */
@@ -1406,7 +1406,7 @@ html body {
         height: auto !important;
     }
     html body nav.navbar.site-nav > .container-lg {
-        min-height: 65px;
+        min-height: 64px;
     }
 }
 
@@ -1414,7 +1414,7 @@ html body {
    bottom line) rather than centred */
 @media (min-width: 576px) {
     html body nav.navbar.site-nav > .container-lg {
-        padding-top: 18px !important;
+        padding-top: 23px !important;
 
     }
 }
@@ -1562,7 +1562,7 @@ html body nav.site-nav .navbar-brand__icon {
     height: 35px;
     margin-left: 8px;
     margin-right: -43px;
-    vertical-align: -11px;
+    vertical-align: -9px;
 }
 
 /* Footer: "Last updated" and the credit line side by side on one row,
@@ -1601,17 +1601,6 @@ html {
     overflow-y: scroll;
 }
 
-/* Each menu item is as wide as its bold (active) form on every tab, so the
-   bold current tab does not push the items after it */
-html body nav.site-nav .navbar-nav .nav-link::after {
-    content: attr(data-text);
-    display: block;
-    height: 0;
-    overflow: hidden;
-    visibility: hidden;
-    font-weight: 600;
-    pointer-events: none;
-}
 
 /* Navbar: name on the left content edge, menu ending on the right content
    edge (same on every tab) */
@@ -1629,4 +1618,33 @@ html body nav.site-nav .navbar-nav .nav-link::after {
 html body.page-research main .text-profile-bio.p-4 {
     padding-left: 0 !important;
     padding-right: 0 !important;
+}
+
+/* Navbar spacing on an 8px grid: name and menu share one baseline, menu
+   items 32px apart, the current tab marked by a 2px blue rule lying on the
+   bar's bottom line (normal weight, so no tab changes width) */
+@media (min-width: 576px) {
+    html body nav.navbar.site-nav > .container-lg,
+    html body nav.site-nav .navbar-nav {
+        align-items: baseline !important;
+    }
+    html body nav.site-nav .navbar-nav .nav-link {
+        margin: 0 16px !important;
+    }
+    html body nav.site-nav .navbar-nav .nav-item:last-child .nav-link {
+        margin-right: 0 !important;
+    }
+    html body nav.site-nav .navbar-nav .active > .nav-link {
+        font-weight: 400 !important;
+    }
+    html body nav.site-nav .navbar-nav .active > .nav-link::before {
+        content: attr(data-text);
+        position: absolute;
+        bottom: -1px;
+        height: 2px;
+        overflow: hidden;
+        color: transparent;
+        background: #1a4f8b;
+        pointer-events: none;
+    }
 }
