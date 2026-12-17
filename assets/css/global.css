@@ -1553,19 +1553,11 @@ html body.page-home main .profile-card h1.profile-name {
     font-weight: 700 !important;
 }
 
-/* Home, desktop: the profile column starts on the same left edge as the
-   "Sangwon Ju" brand in the navbar (photo, name, lines and links left-aligned) */
+/* Desktop: the navbar row (name + links) starts where the centred
+   profile photo starts: (330px column - 200px photo) / 2 = 65px in */
 @media (min-width: 992px) {
-    html body.page-home main .profile-card .card-body {
-        padding-left: 0 !important;
-        padding-right: 0 !important;
-    }
-    html body.page-home main .profile-card .figure,
-    html body.page-home main .profile-card .text-center {
-        text-align: left !important;
-    }
-    html body.page-home main .profile-card .profile-links {
-        justify-content: start;
+    html body nav.site-nav .navbar-brand {
+        margin-left: 65px;
     }
 }
 
