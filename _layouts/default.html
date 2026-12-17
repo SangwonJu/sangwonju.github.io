@@ -11,9 +11,9 @@
     <link rel="preload" href="{{ '/assets/fonts/public-sans/public-sans-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/global.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-    <link rel="icon" href="{{ '/favicon-32.png' | relative_url }}?v=au" type="image/png" sizes="32x32">
-    <link rel="alternate icon" href="{{ '/favicon.ico' | relative_url }}?v=au">
-    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}?v=au">
+    <link rel="icon" href="{{ '/favicon-32.png' | relative_url }}?v=doodle" type="image/png" sizes="32x32">
+    <link rel="alternate icon" href="{{ '/favicon.ico' | relative_url }}?v=doodle">
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}?v=doodle">
     {% assign page_desc = page.description | default: site.description %}
     {% assign share_title = page.title | append: " - " | append: site.data.profile.navbar_name %}
     {% if page.url == "/" %}{% assign share_title = site.data.profile.navbar_name | append: " | Public Administration and Policy, American University" %}{% endif %}
