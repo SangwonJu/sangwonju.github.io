@@ -1568,3 +1568,14 @@ html body.page-home main .profile-card h1.profile-name {
         justify-content: start;
     }
 }
+
+/* Small doodle face to the right of the navbar name */
+html body nav.site-nav .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+}
+html body nav.site-nav .navbar-brand__icon {
+    width: 32px;
+    height: 32px;
+    margin-left: 8px;
+}
