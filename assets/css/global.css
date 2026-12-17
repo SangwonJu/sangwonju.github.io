@@ -1579,3 +1579,33 @@ html body nav.site-nav .navbar-brand__icon {
     height: 32px;
     margin-left: 8px;
 }
+
+/* Footer: "Last updated" and the credit line side by side on one row,
+   each on a single line; below 768px the two lines stack */
+@media (min-width: 768px) {
+    html body .footer .row {
+        flex-wrap: nowrap;
+        align-items: baseline;
+    }
+    html body .footer .row > .col-6 {
+        width: auto;
+        max-width: none;
+        white-space: nowrap;
+    }
+    html body .footer .row > .col-6:first-child {
+        flex: 0 0 auto;
+    }
+    html body .footer .row > .col-6:last-child {
+        flex: 1 1 auto;
+    }
+}
+@media (max-width: 767.98px) {
+    html body .footer .row > .col-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    html body .footer .row > .col-6 .text-right {
+        text-align: left !important;
+        margin-top: 2px;
+    }
+}
