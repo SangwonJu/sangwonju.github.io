@@ -1561,15 +1561,14 @@ html body.page-home main .profile-card h1.profile-name {
     }
 }
 
-/* Small doodle face to the right of the navbar name */
-html body nav.site-nav .navbar-brand {
-    display: inline-flex;
-    align-items: center;
-}
+/* Small doodle face to the right of the navbar name, as tall as the
+   letters: from the top of "S" to the bottom of "g" (0.97em, sitting
+   0.235em below the baseline) */
 html body nav.site-nav .navbar-brand__icon {
-    width: 32px;
-    height: 32px;
-    margin-left: 8px;
+    width: auto;
+    height: 0.97em;
+    margin-left: 0.3em;
+    vertical-align: -0.235em;
 }
 
 /* Footer: "Last updated" and the credit line side by side on one row,
