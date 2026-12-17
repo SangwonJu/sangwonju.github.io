@@ -1561,14 +1561,14 @@ html body.page-home main .profile-card h1.profile-name {
     }
 }
 
-/* Small doodle face to the right of the navbar name, as tall as the
-   letters: from the top of "S" to the bottom of "g" (0.97em, sitting
-   0.235em below the baseline) */
+/* Small doodle face to the right of the navbar name. The drawing fills
+   y 7-245 of the 256px image, so a 25.8px image puts the face from the
+   top of "S" to the bottom of "g" (24px), sitting 7px below the baseline */
 html body nav.site-nav .navbar-brand__icon {
     width: auto;
-    height: 0.97em;
-    margin-left: 0.3em;
-    vertical-align: -0.235em;
+    height: 25.8px;
+    margin-left: 7px;
+    vertical-align: -7px;
 }
 
 /* Footer: "Last updated" and the credit line side by side on one row,

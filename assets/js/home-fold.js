@@ -1,7 +1,7 @@
-/* About page, wide screens: the About text and the photo start 24px under
+/* About page, wide screens: the About text and the photo start 26px under
    the navbar. */
 (function () {
-    var GAP = 24;
+    var GAP = 26;
     function fit() {
         var main = document.querySelector('main');
         var head = document.querySelector('main .text-profile-bio');
