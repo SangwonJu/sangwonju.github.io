@@ -1649,3 +1649,14 @@ html body.page-teaching main h2.pt-2,
 html body.page-cv main .d-flex.pt-2 {
     padding-top: 0 !important;
 }
+
+/* Research, Teaching and CV sit 32px further in on each side, so their left
+   edge lines up with the start of the About profile text (171px at 1440) */
+@media (min-width: 992px) {
+    html body.page-research main.container-lg,
+    html body.page-teaching main.container-lg,
+    html body.page-cv main.container-lg {
+        padding-left: 50px !important;
+        padding-right: 50px !important;
+    }
+}
