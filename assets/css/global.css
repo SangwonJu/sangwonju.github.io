@@ -1553,21 +1553,16 @@ html body.page-home main .profile-card h1.profile-name {
     font-weight: 700 !important;
 }
 
-/* Small doodle face hanging in the margin to the left of the navbar name:
-   35px tall, drawing centred on the capital "S" (11px below the baseline).
-   Its margins net to zero width, so the name and menu keep their places;
-   hidden where the margin is too narrow to hold it. */
+/* Small doodle face to the right of the navbar name: 35px tall, drawing
+   centred on the capital "S" (11px below the baseline). It sits in the gap
+   before "About" and its margins net to zero width, so the name and the
+   menu stay exactly where they were this morning. */
 html body nav.site-nav .navbar-brand__icon {
     width: auto;
     height: 35px;
-    margin-left: -43px;
-    margin-right: 8px;
+    margin-left: 8px;
+    margin-right: -43px;
     vertical-align: -11px;
-}
-@media (max-width: 1259.98px) {
-    html body nav.site-nav .navbar-brand__icon {
-        display: none;
-    }
 }
 
 /* Footer: "Last updated" and the credit line side by side on one row,
