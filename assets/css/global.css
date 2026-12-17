@@ -1594,3 +1594,9 @@ html body nav.site-nav .navbar-brand__icon {
         margin-top: 2px;
     }
 }
+
+/* Always keep the scrollbar's space, so short pages (Teaching, CV) are as
+   wide as long ones and the navbar does not shift between tabs */
+html {
+    overflow-y: scroll;
+}
