@@ -1660,3 +1660,20 @@ html body.page-cv main .d-flex.pt-2 {
         padding-right: 50px !important;
     }
 }
+
+/* Menu over the text column (design option A): from 992px up the bar is a
+   two-column grid, 384px (330px profile column + 54px gap, as on About) then
+   the menu, so "About" starts on the About text's left edge on every tab */
+@media (min-width: 992px) {
+    html body nav.navbar.site-nav > .container-lg {
+        display: grid !important;
+        grid-template-columns: 384px 1fr;
+        align-items: baseline !important;
+    }
+    html body nav.site-nav .navbar-nav {
+        margin-left: 0 !important;
+    }
+    html body nav.site-nav .navbar-nav .nav-item:first-child .nav-link {
+        margin-left: 0 !important;
+    }
+}
